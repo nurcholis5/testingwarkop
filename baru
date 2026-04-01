@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jai Kopi - Kopi Asli, Rasa Pasti</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #fcf9f2; 
+        }
+        
+        /* --- Bagian Hero (Sapaan) --- */
+        .hero { 
+            background-color: #4A2E1B; 
+            color: white; 
+            text-align: center; 
+            padding: 120px 20px; 
+        }
+        .hero h1 { font-size: 3em; margin-bottom: 10px; }
+        .hero p { font-size: 1.2em; margin-bottom: 40px; color: #d1c4b8; }
+        
+        .btn-pesan { 
+            background-color: #E28743; 
+            color: white; 
+            padding: 15px 35px; 
+            text-decoration: none; 
+            font-size: 1.2em; 
+            border-radius: 8px; 
+            font-weight: bold; 
+            transition: 0.3s;
+        }
+        .btn-pesan:hover { background-color: #c97132; }
+
+        /* --- Bagian Menu Kopi --- */
+        .menu-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .menu-section h2 {
+            color: #4A2E1B;
+            font-size: 2.5em;
+        }
+        .menu-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap; /* Agar rapi di layar HP */
+        }
+        .menu-item {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Memberikan efek bayangan */
+            width: 250px;
+        }
+        .menu-item h3 { color: #E28743; margin-top: 0; }
+        .harga { font-weight: bold; color: #4A2E1B; font-size: 1.2em; }
+
+        /* --- Bagian Chatbot AI --- */
+        .ai-section {
+            background-color: #eaddd3;
+            padding: 40px 20px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .chat-box {
+            background-color: white;
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #4A2E1B;
+            height: 150px;
+            overflow-y: auto;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>Selamat Datang di Jai Kopi</h1>
+        <p>Mulai harimu dengan racikan biji kopi pilihan terbaik kami.</p>
+        <a href="#menu" class="btn-pesan">Lihat Menu</a>
+    </div>
+
+    <div id="menu" class="menu-section">
+        <h2>Menu Andalan Kami</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h3>Kopi Susu Jai</h3>
+                <p>Paduan espresso khas Jai Kopi dengan susu krim dan gula aren asli.</p>
+                <p class="harga">Rp 20.000</p>
+            </div>
+            <div class="menu-item">
+                <h3>Americano Dingin</h3>
+                <p>Kopi hitam murni dengan es, cocok untuk menyegarkan hari.</p>
+                <p class="harga">Rp 15.000</p>
+            </div>
+            <div class="menu-item">
+                <h3>Latte Karamel</h3>
+                <p>Espresso lembut dengan tambahan sirup karamel manis.</p>
+                <p class="harga">Rp 25.000</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="ai-section">
+        <h2>Tanya Barista AI Kami</h2>
+        <p>Bingung mau pesan apa? Ceritakan suasana hati Anda, dan AI kami akan merekomendasikan kopi yang pas!</p>
+        
+        <div class="chat-box" id="chat-output">
+            <p><strong>Barista AI:</strong> Halo! Saya siap membantu. Bagaimana perasaan Anda hari ini?</p>
+        </div>
+        
+        <input type="text" id="user-input" placeholder="Ketik di sini (misal: Saya sedang butuh fokus)..." style="width: 300px; padding: 10px; border-radius: 5px; border: 1px solid #ccc;">
+        <button class="btn-pesan" style="padding: 10px 20px; font-size: 1em;" onclick="alert('Fitur AI akan segera diaktifkan!')">Kirim</button>
+    </div>
+
+</body>
+</html>
